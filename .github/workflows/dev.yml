@@ -15,13 +15,13 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Configure AWS credentials
+      - name: Configure AWS credentials using OIDC
         uses: aws-actions/configure-aws-credentials@v6
         with:
-          role-to-assume: arn:aws:iam::126119523611:role/GitHubActions-Terraform-Role
+          role-to-assume: arn:aws:iam::126119523611:role/OIDC
           aws-region: ap-south-1
 
       - name: Verify AWS identity
