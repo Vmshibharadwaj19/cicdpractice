@@ -1,6 +1,5 @@
 
 name: Terraform
-
 on:
   push:
     branches: [feature/day1and2-clean]
