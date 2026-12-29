@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   aws-authentication:
-    runs-on: self-hosted
+    runs-on: [self-hosted, linux, x64, aws-devops-runner]
 
     steps:
       - name: Checkout repository
